@@ -42,12 +42,12 @@ Only progress.
 </p>
 
 ---
-
+<!--
 ## 📊 Power Level
 
-<p align="center">
+<!--<p align="center">
   <img src="./profile/stats.svg" width="100%" alt="GitHub Statistics" />
-</p>
+</p> -->
 
 
 ---
