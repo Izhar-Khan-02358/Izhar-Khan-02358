@@ -43,23 +43,6 @@ Only progress.
 
 ---
 
-
-## 🧠 Open Source Contribution
-
-- 🔗 **AURA_ONE**  
-  Contributed via **Pull Request**, gaining experience with:
-  - collaborating on shared codebases
-  - understanding existing project architecture
-  - improving features through review-based development
-
-<p align="center">
-  <a href="https://github.com/Izhar-Khan-02358?tab=pullrequests">
-    <img src="https://img.shields.io/badge/View_My_Pull_Requests-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
 ## 📊 Power Level
 
 <p align="center">
