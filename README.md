@@ -38,7 +38,7 @@ Only progress.
 ## 🗡️ Shadow Arsenal (Actual Tech Stack)
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,react,nodejs,express,html,css,mysql,postgresql,mongodb,docker,git,github,vscode,postman&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,go,python,js,react,nodejs,express,html,css,mysql,postgresql,mongodb,docker,git,github,vscode,postman&theme=dark" />
 </p>
 
 ---
