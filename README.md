@@ -43,18 +43,6 @@ Only progress.
 
 ---
 
-## 🧩 Active Dungeons (My GitHub Projects)
-
-| Project | Description | Tech |
-|------|------------|------|
-| **CodeForces** | Competitive programming solutions and practice | C++ |
-| **Amazon-Clone** | Frontend Amazon UI clone | HTML, CSS |
-| **Spotify-Clone** | Responsive Spotify UI clone | HTML, CSS |
-| **Medicine-Donation-Portal** | Platform to reduce medicine waste by connecting donors and recipients | HTML, CSS |
-| **Trail-Run-AI-Model** | n8n-based AI assistant that analyzes calendar, weather, AQI & trail data to suggest running decisions | n8n, AI |
-| **Patient-Summary-Recovery-Graph** | n8n workflow that generates AI-based patient summaries and recovery graphs | n8n, AI |
-
----
 
 ## 🧠 Open Source Contribution
 
