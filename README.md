@@ -51,27 +51,3 @@ Only progress.
 
 
 ---
-
-## 🌌 Current Training Arc
-
-- 📘 Practicing **DSA & C++** via Codeforces
-- ⚙️ Building **AI automation using n8n**
-- 🧠 Strengthening **problem-solving mindset**
-- 🚀 Preparing for **internships & open-source**
-
----
-
-<p align="center">
-  <b>“The weakest hunter became the strongest.”</b><br/>
-  I’m still leveling.
-</p>
-
----
-
-## 🔗 Enter the Gate
-
-<p align="center">
-  <a href="mailto:iqjajaiz786@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
